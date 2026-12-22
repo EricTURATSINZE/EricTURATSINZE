@@ -21,9 +21,9 @@ I use the following stack
 
 ### Gist About Me
 
-- 👨🏽‍💻 I’m a full-stack developer with 6 years of experience using MERN stack, specialized in Agile development. 
+- 👨🏽‍💻 I’m a full-stack developer with 7 years of experience using MERN stack and 3 Years of AI Assisted Development, specialized in Agile development. 
 - 👨🏽‍💻 Extensive experience in building front end ReactJs apps with Typscript, using Redux, Zustand to manage state.
-- 👨🏽‍💻 4 Years of hands experience in mobile app development with Flutter and Java, using Riverpod, Bloc, GetX and Provider.
+- 👨🏽‍💻 5 Years of hands experience in mobile app development with Flutter and Java, using Riverpod, Bloc, GetX and Provider.
 - 👯 Looking forward to collaborate on innovative project solutions.
 - 📫 Don't hesitate to reach out to me: <a href="mailto:turatsinzeeric43@gmail.com">send me an E-mail</a>
 - ⚡ Fun fact: Other than programming, I also enjoy playing guitar and drawing.
